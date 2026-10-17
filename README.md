@@ -446,11 +446,9 @@ CortexEDR is a production application of that model applied to automated securit
 
 ## Engineer
 
-Hamza Hafeez is a Software Engineer and AI Systems Researcher focused on building intelligent, production-grade software at the intersection of artificial intelligence, cybersecurity, and distributed systems. His work emphasizes multi-agent architectures, secure software engineering, and developer tooling, with a particular interest in translating AI research into practical systems that solve real engineering problems.
+Hamza Hafeez
 
-He is the founder of Upvista Digital and the author of Project Cortex, a research initiative exploring prefrontal-cortex-inspired multi-agent AI architectures. CortexEDR represents the production application of that research, combining AI orchestration, modern web engineering, and automated security analysis into a scalable platform for developers.
-
-- Website: https://www.cortex-edr.com
+- Website: https://www.hamza-hafeez.site
 - LinkedIn: https://linkedin.com/in/hmza-hb
 - GitHub: https://github.com/hmza-hb
 
