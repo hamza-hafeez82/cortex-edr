@@ -1,7 +1,5 @@
 # Cortex
 
-[![CI](https://github.com/hamza-hafeez82/cortex-edr/actions/workflows/ci.yml/badge.svg)](https://github.com/hamza-hafeez82/cortex-edr/actions/workflows/ci.yml)
-[![Security](https://github.com/hamza-hafeez82/cortex-edr/actions/workflows/security.yml/badge.svg)](https://github.com/hamza-hafeez82/cortex-edr/actions/workflows/security.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Next.js 15](https://img.shields.io/badge/Next.js-15-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6)](https://www.typescriptlang.org/)
